@@ -1,0 +1,10 @@
+ID,productCode,name,description,category,price,currency,quantityInStock,isActive,availableFrom,availableTo,createdAt,createdBy,modifiedAt,modifiedBy
+3a3c3333-aaaa-bbbb-cccc-333333333333,PRD_003,Keyboard,Mechanical keyboard,Accessories,4500,INR,25,true,2024-01-15,2027-12-31
+4b4d4444-aaaa-bbbb-cccc-444444444444,PRD_004,Monitor,27 inch LED Monitor,Electronics,18500,INR,8,true,2023-09-01,2026-09-01
+5c5e5555-aaaa-bbbb-cccc-555555555555,PRD_005,Desk Chair,Ergonomic office chair,Furniture,9200,INR,15,true,2024-03-10,2028-03-10
+6d6f6666-aaaa-bbbb-cccc-666666666666,PRD_006,USB Hub,4-Port USB Hub,Accessories,999,INR,60,true,2022-11-01,2026-11-01
+7e7a7777-aaaa-bbbb-cccc-777777777777,PRD_007,Printer,Laser printer,Electronics,21500,INR,5,false,2021-05-01,2024-12-31
+8f8b8888-aaaa-bbbb-cccc-888888888888,PRD_008,Webcam,HD webcam,Accessories,3200,INR,40,true,2024-08-01,2027-08-01
+9a9c9999-aaaa-bbbb-cccc-999999999999,PRD_009,Router,Dual-band WiFi router,Networking,6800,INR,12,true,2023-02-01,2026-02-01
+aa0d0000-aaaa-bbbb-cccc-000000000000,PRD_010,External HDD,1TB External Hard Drive,Storage,5400,INR,20,true,2024-04-01,2028-04-01
+
